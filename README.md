@@ -8,7 +8,7 @@
 
 - Six short lessons, then ten events of ten levels in ten places: a church hall, a school gym, a pier, a sports centre, a castle, a theatre, an arena, a mountain, a rooftop and the World Final.
 - Your controller is the sword. Only the tip scores, and it scores anywhere on the body.
-- Push a thumbstick forward or back to step, or take real steps.
+- Push a thumbstick forward or back to step. Keep your own feet still: the game moves you.
 - To lunge, straighten your arm, then pull the trigger of your sword hand. Let go to come back.
 - To parry, sweep their blade aside as it comes. Then hit back at once.
 - If you both land within a twenty-fifth of a second, you both score. Step off your end of the piste and they score.
@@ -16,6 +16,7 @@
 - Win six levels in an event to open the next. If it gets too hard, choose Gentle opponents in Settings.
 - B or Y opens the menu, with Quit VR just under it. Press a thumbstick in to mute.
 - For comfort, the edges of the view darken as you move. If gliding still makes you queasy, choose Steps in VR, In a blink, in Settings.
-- Sit or stand with room to stretch out your sword arm all round, and wear the wrist straps.
+- Clear at least 2 by 2 metres. Reach out and take one big step in every direction: you should touch nothing. Keep TVs, lights, furniture, people and pets well out of reach.
+- Turn on your headset's boundary and wear both wrist straps. You play at your own risk.
 
 Created by Seb Harmsworth at [Seagulls Can't Fly](https://seagullscantfly.com/). Built with three.js (MIT licence).
